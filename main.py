@@ -8,12 +8,19 @@ def home():
 
 @app.route('/hello', methods=['GET'])
 def hello():
-    return jsonify({"message":"Hello"}), 200
+    return jsonify({"message":"Hello Guest"}), 200
 
 @app.route('/data', methods=['POST'])
 def data():
+    if not request.is_json:
+        return jsonify({"error":"Request must be in JSON"})
+        
     data = request.get_json()
-    return jsonify(data), 201
+    
+    return jsonify({
+        "message":"Success",
+        "data":data
+    }), 201
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
