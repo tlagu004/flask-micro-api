@@ -1,3 +1,5 @@
+
+
 # Messenger API 🚀
 
 A simple API for sending and receiving messages.
@@ -39,3 +41,8 @@ A simple API for sending and receiving messages.
 - `GET /`: Access Home Page
 - `GET /hello`: Retrieve a hello message
 - `POST /data`: Send a new message
+
+### Screenshots
+![GET Route](/imgs/get.png)
+---
+![POST Route](/imgs/post.png)
